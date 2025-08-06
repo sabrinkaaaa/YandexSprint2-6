@@ -362,3 +362,9 @@ https://cinemaabyss.example.com/api/movies
 kubectl delete all --all -n cinemaabyss
 kubectl delete namespace cinemaabyss
 ```
+
+
+<img width="691" height="78" alt="image" src="https://github.com/user-attachments/assets/f38c9e59-713c-4bae-b2b7-19ad77b7281a" />
+
+<img width="682" height="109" alt="image" src="https://github.com/user-attachments/assets/fbb6522d-2241-43f5-ad05-166303ef3b9c" />
+
