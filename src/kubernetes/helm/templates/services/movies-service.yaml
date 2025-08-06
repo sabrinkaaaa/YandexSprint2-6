@@ -23,10 +23,7 @@ spec:
       labels:
         app: movies-service
     spec:
-{{- if .Values.imagePullSecrets.name }}
-      imagePullSecrets:
-        - name: {{ .Values.imagePullSecrets.name }}
-{{- end }}
+
       containers:
         - name: movies-service
           image: "{{ .Values.moviesService.image.repository }}:{{ .Values.moviesService.image.tag }}"
